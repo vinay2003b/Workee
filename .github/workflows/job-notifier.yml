@@ -5,7 +5,7 @@ on:
   schedule:
     # 9:17 AM, 3:17 PM and 9:17 PM IST
     # GitHub cron uses UTC
-    - cron: '47 3,9,15 * * *'
+    - cron: '0 * * * *'
 
   workflow_dispatch:
 
